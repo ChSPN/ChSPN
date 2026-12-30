@@ -26,6 +26,7 @@ Avant le code, j'ai travaillé en bibliothèque et dans l'administration.
         <li>Plus de 2 300 tests automatisés</li>
       </ul>
       <p><strong>C# · .NET MAUI · Blazor · ASP.NET Core · SQLite · SQL Server</strong></p>
+      <a href="https://github.com/ChSPN/trapp">Voir la présentation →</a>
     </td>
   </tr>
   <tr>
