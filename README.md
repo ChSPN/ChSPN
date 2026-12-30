@@ -47,7 +47,42 @@ Avant le code, j'ai travaillé en bibliothèque et dans l'administration.
       <h3>DogFriendly</h3>
       <p>Site pour trouver des lieux où les chiens sont les bienvenus. Projet de fin de formation, 2024 : titre Développeur Web et Web Mobile (RNCP niveau 5, bac +2).</p>
       <p><strong>C# · ASP.NET Core · Blazor · PostgreSQL · Docker</strong></p>
-      <a href="https://github.com/ChSPN/dogfriendly">Voir le code de DogFriendly →</a>
+      <a href="https://github.com/ChSPN/dogfriendly">Voir le code →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" align="center"><img width="240" alt="Illustration du déploiement sécurisé : un bouclier" src="images/deploiement.png" /></td>
+    <td>
+      <h3>Déploiement sécurisé</h3>
+      <p>Une API se met en ligne toute seule sur un serveur, seulement si les tests de sécurité réussissent. Projet de formation, décembre 2026.</p>
+      <ul>
+        <li>Serveur Linux installé et protégé</li>
+        <li>110 vérifications de sécurité avant chaque mise en ligne</li>
+      </ul>
+      <p><strong>Docker · Nginx · GitHub Actions · Postman</strong></p>
+      <a href="https://github.com/ChSPN/Based-repo-for-deploiement-on-vps">Voir le code →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" align="center"><img width="240" alt="Illustration de l'éco-conception : une feuille" src="images/eco.png" /></td>
+    <td>
+      <h3>Éco-conception</h3>
+      <p>Audit d'un tableau de bord volontairement trop lourd, avec des mesures avant et après. Projet de formation, juin 2026.</p>
+      <ul>
+        <li>91 % de données en moins sur 30 secondes</li>
+        <li>68 % de requêtes en moins</li>
+      </ul>
+      <p><strong>TypeScript · React · Express</strong></p>
+      <a href="https://github.com/ChSPN/eco-training-starters">Voir le code →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" align="center"><img width="240" alt="Illustration de Carambar : un bonbon" src="images/carambar.png" /></td>
+    <td>
+      <h3>Carambar</h3>
+      <p>Un site qui affiche une blague à chaque clic, et l'API qui la choisit. Épreuve de sélection de ma formation actuelle, mai 2025.</p>
+      <p><strong>TypeScript · Express · SQLite · Swagger</strong></p>
+      <a href="https://github.com/ChSPN/carambar">Voir le code →</a>
     </td>
   </tr>
 </table>
