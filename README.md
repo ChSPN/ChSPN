@@ -40,6 +40,7 @@ Avant le code, j'ai travaillé en bibliothèque et dans l'administration.
         <li>Près de 300 tests automatisés</li>
       </ul>
       <p><strong>C# · .NET 10 · Blazor · SQLite · EF Core</strong></p>
+      <a href="https://github.com/ChSPN/jalon">Voir la présentation →</a>
     </td>
   </tr>
   <tr>
