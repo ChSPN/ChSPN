@@ -1,65 +1,98 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=180&section=header&text=Charlène%20Scomparin&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Développeuse%20.NET%20·%20Alternante%20@%20Neoledge&descAlignY=58&descSize=16" />
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Clean+code%2C+clean+mind;En+formation+aujourd'hui%2C+en+prod+demain;Build.+Break.+Fix.+Repeat.;.NET+developer+by+day%2C+learner+by+night)](https://git.io/typing-svg)
-
-</div>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="images/bandeau-fixe.svg" />
+  <img width="100%" alt="Charlène Scomparin, développeuse .NET, C#, ASP.NET Core" src="images/bandeau.svg" />
+</picture>
 
 ## À propos
 
-Formation RNCP 6 - **Concepteur Développeur d'applications** (bac +3/4) @ [Simplon](https://simplon.co)  
-Alternance **Ingénieure en développement** @ [Neoledge](https://www.neoledge.com) · Lille  
-Basée à Lille - Tourcoing
+Développeuse .NET en alternance chez [NeoLedge](https://www.neoledge.com), à Lille, je travaille sur Elise, un logiciel de gestion électronique de documents.
 
-## Stack
+Je prépare le titre **Concepteur Développeur d'Applications** (RNCP niveau 6, bac +3/4) avec [Simplon](https://simplon.co).
+Avant le code, j'ai travaillé en bibliothèque et dans l'administration.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,vue,docker&theme=dark" />
-</div>
+<p><img width="100%" alt="" src="images/fil.svg" /></p>
 
 ## Projets
 
-<div align="center">
 <table>
   <tr>
-    <td width="220">
-      <a href="https://github.com/ChSPN/DogFriendly">
-        <img width="215" height="200" alt="logo_dogfriendly" src="https://github.com/user-attachments/assets/c4217f06-aeb7-4c9f-9978-f4bcc3e49306" />
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>DogFriendly</h3>
-      <p>Projet de fin de formation RNCP 5 - Développeur web & web mobile (bac+2)<br/>
-      Plateforme pour trouver des lieux dog-friendly autour de vous.<br/>
-      Stack : <strong>C# · .NET · Vue.js · Docker</strong></p>
-      <a href="https://github.com/ChSPN/DogFriendly">Voir le projet →</a>
+    <td width="32%" align="center"><img width="240" alt="Logo de TrApp : un diable de Tasmanie et une loupe" src="images/trapp.png" /></td>
+    <td>
+      <h3>TrApp</h3>
+      <p>Application tablette pour suivre une maladie du diable de Tasmanie, pensée pour les équipes de l'Université de Tasmanie. Projet de formation, conçu et développé seule.</p>
+      <ul>
+        <li>Saisie <strong>sans réseau</strong>, puis synchronisation avec le serveur</li>
+        <li>Base locale chiffrée et droits selon le rôle de chaque personne</li>
+        <li>Plus de 2 300 tests automatisés</li>
+      </ul>
+      <p><strong>C# · .NET MAUI · Blazor · ASP.NET Core · SQLite · SQL Server</strong></p>
     </td>
   </tr>
-  <tr><td colspan="2" height="12"></td></tr>
   <tr>
-    <td width="220">
-      <img width="215" height="200" alt="logo_trapp" src="logo_trapp.png" />
+    <td width="32%" align="center"><img width="240" alt="Illustration de Jalon : un sentier avec deux drapeaux" src="images/jalon.png" /></td>
+    <td>
+      <h3>Jalon</h3>
+      <p>Application qui aide à s'organiser pendant une recherche d'emploi : chaque candidature est suivie de l'envoi à la réponse, avec les relances, les entretiens et les contacts. Projet personnel, décembre 2026.</p>
+      <ul>
+        <li>Les données restent sur l'ordinateur</li>
+        <li>Règles de gestion séparées de l'écran et de la base</li>
+        <li>Près de 300 tests automatisés</li>
+      </ul>
+      <p><strong>C# · .NET 10 · Blazor · SQLite · EF Core</strong></p>
     </td>
-    <td valign="middle">
-      <h3>TrApp <img src="https://img.shields.io/badge/Work%20In%20Progress-6C63FF?style=flat-square" /></h3>
-      <p>Projet de fin de formation RNCP 6 - Concepteur développeur d'applications (bac+3/4)<br/>
-      Application de collecte de données terrain pour chercheurs & scientifiques.<br/>
-      Stack prévue : <strong>C# · .NET MAUI</strong></p>
-      <a href="https://github.com/ChSPN/TrApp">Voir le projet →</a>
+  </tr>
+  <tr>
+    <td width="32%" align="center"><img width="240" alt="Logo de DogFriendly : une tête de chien blanc" src="images/dogfriendly.png" /></td>
+    <td>
+      <h3>DogFriendly</h3>
+      <p>Site pour trouver des lieux où les chiens sont les bienvenus. Projet de fin de formation, 2024 : titre Développeur Web et Web Mobile (RNCP niveau 5, bac +2).</p>
+      <p><strong>C# · ASP.NET Core · Blazor · PostgreSQL · Docker</strong></p>
+      <a href="https://github.com/ChSPN/dogfriendly">Voir le code de DogFriendly →</a>
     </td>
   </tr>
 </table>
-</div>
 
-<div align="center">
+Le code de TrApp et celui de Jalon sont dans des dépôts privés.
 
-### Envie d'échanger ou de collaborer ?
+<p><img width="100%" alt="" src="images/fil.svg" /></p>
 
-[![LinkedIn](https://img.shields.io/badge/Retrouvez%20moi%20sur%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charlene-scomparin/)
+## Technologies
 
-</div>
+**Développement**
 
-</div>
+<p>
+<img alt="C#" src="https://img.shields.io/badge/C%23-4E2A54?style=for-the-badge" />
+<img alt=".NET" src="https://img.shields.io/badge/.NET-4E2A54?style=for-the-badge" />
+<img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-4E2A54?style=for-the-badge" />
+<img alt="API REST" src="https://img.shields.io/badge/API%20REST-4E2A54?style=for-the-badge" />
+<img alt="EF Core" src="https://img.shields.io/badge/EF%20Core-4E2A54?style=for-the-badge" />
+<img alt="Blazor" src="https://img.shields.io/badge/Blazor-4E2A54?style=for-the-badge" />
+<img alt=".NET MAUI" src="https://img.shields.io/badge/.NET%20MAUI-4E2A54?style=for-the-badge" />
+<img alt="HTML" src="https://img.shields.io/badge/HTML-4E2A54?style=for-the-badge" />
+<img alt="CSS" src="https://img.shields.io/badge/CSS-4E2A54?style=for-the-badge" />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" />
+**Bases de données**
+
+<p>
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-B04A3A?style=for-the-badge" />
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-B04A3A?style=for-the-badge" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-B04A3A?style=for-the-badge" />
+</p>
+
+**Qualité et DevOps**
+
+<p>
+<img alt="Tests unitaires" src="https://img.shields.io/badge/Tests%20unitaires-8A5A12?style=for-the-badge" />
+<img alt="Git" src="https://img.shields.io/badge/Git-8A5A12?style=for-the-badge" />
+<img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-8A5A12?style=for-the-badge" />
+<img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-8A5A12?style=for-the-badge" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-8A5A12?style=for-the-badge" />
+<img alt="SonarCloud" src="https://img.shields.io/badge/SonarCloud-8A5A12?style=for-the-badge" />
+</p>
+
+<p><img width="100%" alt="" src="images/fil.svg" /></p>
+
+## Me contacter
+
+<a href="https://www.linkedin.com/in/charlene-scomparin/"><img alt="Mon profil LinkedIn" src="https://img.shields.io/badge/Mon%20profil%20LinkedIn-4E2A54?style=for-the-badge" /></a>
