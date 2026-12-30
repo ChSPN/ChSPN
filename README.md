@@ -89,7 +89,7 @@ Avant le code, j'ai travaillé en bibliothèque et dans l'administration.
   </tr>
 </table>
 
-Le code de TrApp et celui de Jalon sont dans des dépôts privés.
+Le code de TrApp et celui de Jalon sont dans des dépôts privés. TrApp est développé sur Azure DevOps : son activité n'apparaît pas sur GitHub.
 
 <p><img width="100%" alt="" src="images/fil.svg" /></p>
 
