@@ -19,7 +19,7 @@ Avant le code, j'ai travaillé en bibliothèque et dans l'administration.
     <td width="32%" align="center"><img width="240" alt="Logo de TrApp : un diable de Tasmanie et une loupe" src="images/trapp.png" /></td>
     <td>
       <h3>TrApp</h3>
-      <p>Application tablette pour suivre une maladie du diable de Tasmanie, pensée pour les équipes de l'Université de Tasmanie. Projet de formation, conçu et développé seule.</p>
+      <p>Application tablette pour suivre une maladie du diable de Tasmanie, pensée pour les équipes de l'Université de Tasmanie. Projet de formation, conçu et développé seule. Son code est sur Azure DevOps : cette activité n'apparaît pas sur GitHub.</p>
       <ul>
         <li>Saisie <strong>sans réseau</strong>, puis synchronisation avec le serveur</li>
         <li>Base locale chiffrée et droits selon le rôle de chaque personne</li>
@@ -89,7 +89,7 @@ Avant le code, j'ai travaillé en bibliothèque et dans l'administration.
   </tr>
 </table>
 
-Le code de TrApp et celui de Jalon sont dans des dépôts privés. TrApp est développé sur Azure DevOps : son activité n'apparaît pas sur GitHub.
+Le code de TrApp et celui de Jalon sont dans des dépôts privés.
 
 <p><img width="100%" alt="" src="images/fil.svg" /></p>
 
